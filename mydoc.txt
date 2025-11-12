@@ -1,0 +1,4 @@
+echo "группа 110_ИС" > mydoc.txt
+echo "Фамиля:Юлдашева " >> mydoc.txt
+echo "Имя: Зухро" >> mydoc.txt
+echo "Отчество: Наимджонна" >> mydoc.txt
